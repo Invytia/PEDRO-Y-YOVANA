@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Boda de Pedro Javier y Yovana · 6 de marzo de 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Great+Vibes&family=Lora:ital@0;1&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--cream:#FCF8F5;--rose:#A9566B;--pink:#F3C9D1;--sage:#8FAE8B;--green:#2F4A39;--t:#3C3A34}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:Lora,serif;color:var(--t);line-height:1.6}
+#bg{position:fixed;top:0;left:0;width:100%;height:100lvh;background:#e4e9e0 url('assets/fondo.jpg') center/cover no-repeat;z-index:-1}
+body.locked{overflow:hidden;height:100dvh}
+[hidden]{display:none!important}
+#env{position:fixed;inset:0;z-index:99;background:url('assets/fondo.jpg') center/cover #e4e9e0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;text-align:center;color:var(--green);transition:opacity 1s,visibility 1s}
+#env.out{opacity:0;visibility:hidden}
+.e-kicker{font:500 .8rem Montserrat,sans-serif;letter-spacing:5px;text-transform:uppercase}
+.e-names{font:clamp(2.9rem,14vw,4.2rem)/1.3 'Great Vibes',cursive;color:var(--rose)}
+.e-date{font:italic 1.05rem 'Playfair Display',serif;border-block:1px solid #b99a55;padding:4px 18px;margin-bottom:40px}
+.e-hint{font:500 .75rem Montserrat,sans-serif;letter-spacing:3px;text-transform:uppercase;margin-top:34px;transition:opacity .3s}
+.paper{background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
+.envelope{position:relative;width:min(340px,86vw);aspect-ratio:34/23;background:none;border:0;cursor:pointer;filter:drop-shadow(0 18px 22px #2f4a3955);perspective:1000px;animation:float 4s ease-in-out infinite}
+.envelope i,.envelope svg{position:absolute;inset:0;width:100%;height:100%}
+.back{box-shadow:inset 0 0 30px #0000000d}
+.front{clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%);z-index:2}
+.envelope svg{z-index:2;fill:none;stroke:#d8d8d8;stroke-width:1}
+.flap{position:absolute;inset:0;z-index:3;transform-origin:top;transition:transform .9s;filter:drop-shadow(0 3px 3px #0000002e)}
+.flap i{clip-path:polygon(0 0,100% 0,50% 58%)}
+.seal{position:absolute;z-index:4;top:calc(58% - 33px);left:calc(50% - 33px);width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b9cdb4,#7f9c7b 60%,#5f7d5d);box-shadow:0 3px 8px #0005,inset 0 0 0 5px #ffffff40;color:#fff;display:grid;place-items:center;font:1.15rem 'Playfair Display',serif;transition:opacity .3s}
+.open .flap{transform:rotateX(180deg);z-index:1}.open .seal{opacity:0}
+@media(max-height:560px){.e-date{margin-bottom:16px}.e-hint{margin-top:16px}.e-names{font-size:2.6rem}.envelope{width:min(280px,70vw)}}
+.hero{position:relative;height:100svh;min-height:520px;overflow:hidden;max-width:480px;margin:auto}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center top;animation:zoom 22s ease-in-out infinite alternate}
+.hero-text{position:absolute;inset:auto 0 0;padding:110px 16px 34px;text-align:center;color:#fff;background:linear-gradient(transparent,#1d3025ee 65%)}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:400}
+h1{font-size:clamp(2.4rem,12vw,3.6rem);line-height:1.05}
+h1 span{display:block;font-family:'Great Vibes',cursive;color:var(--pink)}
+h2{font-size:1.6rem;color:var(--green);line-height:1.25}
+h3{color:var(--rose);margin-top:14px}
+main{max-width:480px;margin:auto;padding:18px 12px 90px;display:flex;flex-direction:column;gap:18px}
+
+.panel{background:#fffdfbb8;border:1px solid #b99a5566;text-align:center;padding:36px 20px;border-radius:14px;box-shadow:0 14px 35px #2f4a3933}
+.dark{background:#e3ecdfcc}
+.div{color:var(--sage);margin:10px 0}
+.photo img{display:block;width:100%;height:auto;border:6px solid #fff;border-radius:8px;box-shadow:0 14px 35px #2f4a3944}
+.sans{font:500 .85rem Montserrat,sans-serif;letter-spacing:1px;margin:8px 0}
+.script{font:2.6rem/1.2 'Great Vibes',cursive;color:var(--rose);margin:8px 0}
+.quote{font-style:italic;font-size:1.1rem;margin-bottom:14px}
+.big{font:2.4rem 'Playfair Display',serif;color:var(--rose)}
+.month{margin-top:22px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:300px;margin:auto;font:.8rem Montserrat,sans-serif}
+.cal span,.cal b{padding:7px 0}
+.cal .hl{background:var(--rose);color:#fff;border-radius:50%;animation:pulse 2s infinite}
+#count{display:flex;justify-content:space-around;border-block:1px solid var(--sage);padding:14px 0;margin:22px 0;font:.7rem Montserrat,sans-serif}
+#count b{display:block;font-size:1.5rem;color:var(--rose)}
+.btn{display:inline-block;background:var(--rose);color:#fff;border:0;border-radius:8px;padding:14px 20px;margin-top:12px;font:600 .85rem Montserrat,sans-serif;text-decoration:none;cursor:pointer}
+.full{display:block;width:100%}
+.map{height:250px;margin-top:14px;border-radius:12px;overflow:hidden;border:4px solid #fff;box-shadow:0 8px 20px #0002}
+.map iframe{width:100%;height:100%;border:0}
+.tl{list-style:none;text-align:left;max-width:270px;margin:10px auto}
+.tl li{display:flex;gap:16px;align-items:center;margin-bottom:22px}
+.tl i{width:44px;height:44px;flex:none;border-radius:50%;background:var(--pink);color:var(--green);display:grid;place-items:center}
+.tl b,.tl span{display:block}.tl b{color:var(--rose);font-family:Montserrat,sans-serif}
+.sw{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.sw i{width:40px;height:40px;border-radius:50%;box-shadow:0 3px 8px #0003}
+.num{font:600 1.05rem Montserrat,sans-serif;letter-spacing:1px}
+input,select,textarea{width:100%;font:16px Lora,serif;padding:13px;margin-top:12px;border:2px solid var(--pink);border-radius:8px;background:#fff}
+.guest{margin-top:12px;border-bottom:1px solid var(--pink);padding-bottom:8px}.guest input{width:auto;margin:0 4px 0 14px}
+#audio{position:fixed;right:18px;bottom:18px;width:50px;height:50px;border-radius:50%;border:2px solid #fff;background:var(--rose);color:#fff;z-index:50;font-size:1.1rem}
+.js .fade{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s}.js .fade.in{opacity:1;transform:none}
+.petal{position:fixed;top:-20px;width:11px;height:15px;border-radius:150% 0;pointer-events:none;z-index:40;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(8vw,108vh) rotate(600deg)}}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+@keyframes zoom{to{scale:1.1}}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #a9566b33}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+</style></head>
+<body class="locked">
+<div id="bg"></div>
+<!-- Canción (subir como assets/song.mp3): https://open.spotify.com/track/70h2rOY9K2UbTzvGNun6XK -->
+<audio id="song" src="assets/song.mp3" loop></audio>
+<div id="env">
+<p class="e-kicker">Nuestra boda</p>
+<p class="e-names">Pedro &amp; Yovana</p>
+<p class="e-date">6 de marzo de 2027</p>
+<button class="envelope" id="sobre" onclick="abrir()" aria-label="Abrir invitación">
+<i class="back paper"></i><i class="front paper"></i>
+<svg viewBox="0 0 340 230" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L170 125L340 0M0 230L142 105M340 230L198 105"/></svg>
+<span class="flap"><i class="paper"></i></span><span class="seal">P&amp;Y</span></button>
+<p class="e-hint" id="hint">Toca el sobre para abrir</p></div>
+<button id="audio" onclick="toggle()" aria-label="Música" hidden>♪</button>
+<header class="hero"><img src="assets/1.jpg" alt="Pedro Javier y Yovana"><div class="hero-text">
+<p class="sans">Nuestra boda</p><h1>Pedro Javier<span>&amp;</span>Yovana</h1><p class="sans">6 de marzo de 2027</p></div></header>
+<main>
+<section class="panel fade"><p class="quote">Acompáñanos a celebrar el día en que uniremos nuestras vidas.</p>
+<p class="sans">Reserva la fecha</p><div class="big">06 · 03 · 2027</div><p class="sans">Sábado</p>
+<p class="sans month">Marzo 2027</p><div class="cal"><b>D</b><b>L</b><b>M</b><b>M</b><b>J</b><b>V</b><b>S</b><i></i><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span class=hl>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div>
+<div id="count"><span><b id="d">0</b>días</span><span><b id="h">0</b>hrs</span><span><b id="m">0</b>min</span><span><b id="s">0</b>seg</span></div>
+<button class="btn full" onclick="ics()">Agregar al calendario</button></section>
+<figure class="photo fade"><img src="assets/2.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Con la bendición de nuestros padres</h2><div class="div">&#10047;</div><h3>Padres de la novia</h3><p>Javier Barrios Llamas<br>Irene Velasquez Rendon</p>
+<h3>Padres del novio</h3><p>Javier Infante López<br>Carmen Sanchez Valenzuela</p></section>
+<figure class="photo fade"><img src="assets/3.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel dark fade"><h2>Nuestros padrinos</h2><div class="div">&#10047;</div><p>José Rodríguez Robles<br>y Andrea Melissa Mendoza Ochoa</p><div class="div">&#10047;</div>
+<p>Diego Pablo Hernández Altamirano<br>y Karen Alejandra Infante Sánchez</p></section>
+<figure class="photo fade"><img src="assets/4.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Ceremonia religiosa</h2><div class="div">&#10047;</div><div class="script">Santuario de Guadalupe</div><p class="sans">4:00 PM</p>
+<div class="map"><iframe title="Mapa de Santuario de Guadalupe" src="https://www.google.com/maps?q=27.4898127,-109.9390803&z=17&output=embed" loading="lazy"></iframe></div>
+<a class="btn full" href="https://maps.app.goo.gl/gfX1WUbhhJ35CuuU9?g_st=ic" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></section>
+<figure class="photo fade"><img src="assets/5.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Recepción y boda civil</h2><div class="div">&#10047;</div><div class="script">Jardín Duland</div><p class="sans">8:00 PM</p>
+<div class="map"><iframe title="Mapa de Jardín Duland" src="https://www.google.com/maps?q=27.5007101,-109.9774199&z=17&output=embed" loading="lazy"></iframe></div>
+<a class="btn full" href="https://maps.app.goo.gl/QWVdzpy3v6qjyN3n6?g_st=ic" target="_blank" rel="noopener">Cómo llegar en Google Maps</a></section>
+<figure class="photo fade"><img src="assets/6.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel dark fade"><h2>Itinerario</h2><div class="div">&#10047;</div><ul class="tl"><li class="fade"><i class="fa-solid fa-church"></i><div><b>4:00 PM</b><span>Ceremonia religiosa</span></div></li><li class="fade"><i class="fa-solid fa-door-open"></i><div><b>8:00 PM</b><span>Recepción</span></div></li><li class="fade"><i class="fa-solid fa-file-signature"></i><div><b>8:15 PM</b><span>Boda civil</span></div></li><li class="fade"><i class="fa-solid fa-martini-glass-citrus"></i><div><b>8:45 PM</b><span>Cóctel</span></div></li><li class="fade"><i class="fa-solid fa-utensils"></i><div><b>9:00 PM</b><span>Banquete</span></div></li><li class="fade"><i class="fa-solid fa-music"></i><div><b>9:30 PM</b><span>Vals</span></div></li></ul></section>
+<figure class="photo fade"><img src="assets/7.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Código de vestimenta</h2><div class="div">&#10047;</div><p class="script">Formal</p><p>Sugerimos colores pastel.</p><div class="sw"><i style="background:#F4C2CC"></i><i style="background:#B9D3B5"></i><i style="background:#C9DCEB"></i><i style="background:#D9CBE8"></i><i style="background:#F8D9C0"></i><i style="background:#F6EBB5"></i></div></section>
+<figure class="photo fade"><img src="assets/8.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Regalos</h2><div class="div">&#10047;</div><p>Si deseas tener algún detalle con nosotros, aquí tienes nuestra cuenta.</p><p class="script">BBVA</p><p class="sans">CLABE</p><p class="num">012 180 015367075338</p><button class="btn" onclick="copiar('012180015367075338',this)">Copiar CLABE</button><p class="sans">Tarjeta</p><p class="num">4152 3144 1909 5693</p><button class="btn" onclick="copiar('4152314419095693',this)">Copiar Tarjeta</button></section>
+<figure class="photo fade"><img src="assets/9.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Hospedaje sugerido</h2><div class="div">&#10047;</div><p>Para quienes nos visitan de fuera:</p>
+<a class="btn full" href="https://maps.app.goo.gl/G56HrTBpkJCExr6d9?g_st=iwb" target="_blank" rel="noopener">Hotel Fiesta Inn</a>
+<a class="btn full" href="https://maps.app.goo.gl/8V5TzWiUYSiVSR73A?g_st=iwb" target="_blank" rel="noopener">Holiday Inn Express</a></section>
+<figure class="photo fade"><img src="assets/10.jpg" alt="Pedro Javier y Yovana" loading="lazy"></figure>
+<section class="panel fade"><h2>Confirma tu asistencia</h2><div class="div">&#10047;</div><p class="sans">Antes del 6 de febrero de 2027</p>
+<div id="pase" hidden><p class="sans">Pase de entrada</p><p class="script" id="gname"></p><p>Lugares reservados: <b id="gpass"></b></p></div>
+<div id="generic"><input id="nom" placeholder="Nombre(s)" aria-label="Nombre"><input id="ape" placeholder="Apellidos" aria-label="Apellidos">
+<select id="asis" aria-label="¿Asistirás?"><option value="">¿Asistirás?</option><option>¡Sí, ahí estaré!</option><option>Lamentablemente no podré asistir</option></select></div>
+<div id="list"></div><button class="btn full" onclick="rsvp()">Confirmar por WhatsApp</button></section>
+<section class="panel fade"><h2>Buenos deseos</h2><div class="div">&#10047;</div><textarea id="wish" rows="4" placeholder="Escribe un mensaje para los novios" aria-label="Mensaje"></textarea>
+<button class="btn full" onclick="deseo()">Enviar mensaje</button></section>
+<section class="panel dark fade"><h2>¡Gracias!</h2><div class="div">&#10047;</div><p>Tu presencia hará de este día un momento inolvidable.</p><p class="script">Pedro Javier &amp; Yovana</p></section>
+</main>
+<script>
+const $=id=>document.getElementById(id), TEL='526441881097', song=$('song');
+const icon=()=>$('audio').textContent=song.paused?'♪':'❚❚';
+function toggle(){song.paused?song.play().catch(()=>{}):song.pause()}
+song.onplay=song.onpause=icon;
+function abrir(){const e=$('sobre');e.classList.add('open');e.disabled=true;$('hint').style.opacity=0;song.play().catch(()=>{});
+ setTimeout(entrar,1300)}
+function entrar(){$('env').classList.add('out');document.body.classList.remove('locked');scrollTo(0,0);$('audio').hidden=false;
+ const o=new IntersectionObserver(l=>l.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.08});
+ document.querySelectorAll('.fade').forEach(el=>o.observe(el))}
+document.documentElement.classList.add('js');
+for(let i=0;i<12;i++){const p=document.createElement('i');p.className='petal';
+ p.style.cssText=`left:${Math.random()*100}%;background:${['#f3c9d1','#b9d3b5','#e9a9b6'][i%3]};animation-duration:${11+Math.random()*9}s;animation-delay:-${Math.random()*18}s`;document.body.appendChild(p)}
+const FECHA=new Date('2027-03-06T16:00:00').getTime();
+function tick(){const t=FECHA-Date.now();if(t<0){$('count').textContent='¡Llegó el gran día!';clearInterval(timer);return}
+ [['d',864e5,1e9],['h',36e5,24],['m',6e4,60],['s',1e3,60]].forEach(([id,u,mod])=>$(id).textContent=Math.floor(t/u)%mod)}
+const timer=setInterval(tick,1000);tick();
+const q=new URLSearchParams(location.search), inv=q.get('invitado'), pases=q.get('pases');
+const nombres=(q.get('nombres')||'').split(',').map(n=>n.trim()).filter(Boolean);
+if(inv&&pases){$('pase').hidden=false;$('gname').textContent=inv;$('gpass').textContent=pases}
+if(nombres.length){$('generic').hidden=true;nombres.forEach((n,i)=>{const d=document.createElement('div');d.className='guest';
+ d.innerHTML=`<p></p><label><input type="radio" name="a${i}" value="Sí">Sí</label><label><input type="radio" name="a${i}" value="No">No</label>`;
+ d.firstChild.textContent=n;$('list').appendChild(d)})}
+const wa=m=>window.open(`https://wa.me/${TEL}?text=${encodeURIComponent(m)}`,'_blank');
+function rsvp(){
+ if(nombres.length){const r=nombres.map((n,i)=>[n,document.querySelector(`[name=a${i}]:checked`)?.value]);
+  if(r.some(x=>!x[1]))return alert('Indica si asiste cada persona de la lista.');
+  return wa(`¡Hola Pedro Javier y Yovana! Confirmación de ${inv||'nuestra familia'} para su boda:\n\n`+r.map(([n,v])=>(v==='Sí'?'✅ ':'❌ ')+n).join('\n'))}
+ const n=$('nom').value.trim(),a=$('ape').value.trim(),v=$('asis').value;
+ if(!n||!a||!v)return alert('Completa tu nombre, apellidos y respuesta.');
+ wa(`Hola Pedro Javier y Yovana, soy *${n} ${a}*. Mi respuesta para su boda: *${v}*`)}
+function deseo(){const t=$('wish').value.trim();if(!t)return alert('Escribe un mensaje primero.');wa(`¡Hola Pedro Javier y Yovana! Mis mejores deseos por su boda:\n\n"${t}"`)}
+function copiar(n,b){const t=b.textContent;const f=()=>prompt('Copia el número:',n);
+ navigator.clipboard?navigator.clipboard.writeText(n).then(()=>{b.textContent='¡Copiado!';setTimeout(()=>b.textContent=t,2000)},f):f()}
+function ics(){const c=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Invytia//ES','BEGIN:VEVENT','UID:boda-pedro-yovana-20270306','DTSTAMP:20261229T000000Z','DTSTART:20270306T160000','DTEND:20270307T020000','SUMMARY:Boda de Pedro Javier y Yovana','LOCATION:Santuario de Guadalupe','DESCRIPTION:Recepción a las 8:00 PM en Jardín Duland','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/calendar'}));a.download='Boda_Pedro_y_Yovana.ics';document.body.appendChild(a);a.click();a.remove()}
+</script></body></html>
